@@ -184,6 +184,13 @@ PAGES.append(dict(
   <li><strong>Robot seul :</strong> les escaliers, les recoins, les voitures, et tout ce qui est en hauteur.</li>
 </ul>
 
+<h2>Ce que ça donne sur les sols d'ici</h2>
+<p>Le carrelage et le marbre, très courants dans les appartements marocains, sont le terrain idéal d'un balai : la brosse ramasse la poussière fine sans la projeter, et le passage est rapide. Le zellige et les carreaux anciens à joints larges demandent en revanche une brosse souple, sinon les joints s'usent et la poussière s'accumule dans les creux.</p>
+<p>Les tapis berbères et les tapis de salon épais sont l'inverse : ils retiennent le sable en profondeur, et un balai ne fait que passer dessus. C'est le cas typique où un traîneau filaire, avec sa brosse à tapis et sa puissance, fait un travail qu'aucun balai ne remplace. Si votre salon a un grand tapis, prévoyez les deux appareils, ou choisissez le traîneau et acceptez le cordon.</p>
+
+<h2>Le calcul de l'autonomie, sans marketing</h2>
+<p>Un balai annoncé à 45 minutes tient souvent 20 à 25 minutes en mode normal, et 8 à 12 minutes en mode turbo. Sur 80 m² de carrelage, un passage complet prend 10 à 15 minutes : un seul passage par charge suffit donc, mais pas deux. Si vous voulez nettoyer tout l'appartement d'affilée, regardez l'autonomie en mode normal, pas le chiffre en gros sur la boîte, et vérifiez si une deuxième batterie est fournie.</p>
+
 <h2>Le piège de l'appareil « tout en un »</h2>
 <p>Les balais vendus comme « aspirateur et laveur » lavent en effet, mais avec un réservoir minuscule et sans la puissance d'un vrai laveur. Les traîneaux vendus comme « silencieux » le sont en mode éco, celui qui n'aspire rien. Un appareil qui promet tout fait généralement chaque chose à moitié, et le prix le reflète mal.</p>
 
@@ -284,7 +291,13 @@ PAGES.append(dict(
 <h2>6. Les promotions</h2>
 <p>Sur ce rayon, les remises de 20 à 50 % sont courantes et parfois réelles : plusieurs modèles relevés le 22 décembre 2026 affichaient une réduction de 40 à 56 %. Deux règles : comparez le prix final, pas le pourcentage ; et vérifiez que le modèle n'est pas une fin de série dont les filtres ne seront plus produits.</p>
 
-<h2>7. La liste courte</h2>
+<h2>7. Le bon moment pour acheter</h2>
+<p>Sur ce rayon, les promotions tournent : plusieurs modèles relevés le 22 décembre 2026 affichaient 40 à 56 % de remise, ce qui veut dire que le prix « normal » est rarement payé. Deux périodes sont intéressantes : les changements de gamme, quand un modèle est remplacé et que les derniers exemplaires baissent, et les opérations de fin d'année. Dans les deux cas, vérifiez que les filtres et la batterie du modèle restent disponibles : une fin de série à moitié prix coûte cher si le filtre ne se trouve plus.</p>
+
+<h2>8. Livraison ou retrait</h2>
+<p>Un aspirateur est volumineux et parfois lourd. Si le revendeur propose le retrait en magasin, cela évite les frais de livraison et permet de vérifier le carton avant de partir. Si vous commandez en ligne, vérifiez le délai et le transporteur : un appareil livré sans protection arrive souvent avec un bac fendu, et le remplacement prend des semaines.</p>
+
+<h2>9. La liste courte</h2>
 <ol>
   <li>Le modèle est-il vendu chez au moins deux revendeurs marocains ?</li>
   <li>Le filtre se trouve-t-il, et à quel prix ?</li>
