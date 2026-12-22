@@ -1,0 +1,213 @@
+{
+  "releve": "22 décembre 2026",
+  "note": "Prix en dirhams (MAD) relevés le 22 décembre 2026 sur des pages publiques de revendeurs marocains. Les promotions changent vite : vérifiez la fiche avant de commander. Le prix barré est celui affiché avant remise sur la même page.",
+  "items": [
+    {
+      "modele": "Ufesa Srick Tropcal 600 W",
+      "categorie": "filaire",
+      "prix": 399,
+      "enseigne": "Electroplanet",
+      "releve": "22/12/2026",
+      "prix_barre": 799
+    },
+    {
+      "modele": "Ufesa Balai Artica 22,2 V",
+      "categorie": "balai",
+      "prix": 599,
+      "enseigne": "Electroplanet",
+      "releve": "22/12/2026",
+      "prix_barre": 1199
+    },
+    {
+      "modele": "Samsung Balai Inverter VS20C8524",
+      "categorie": "balai",
+      "prix": 5199,
+      "enseigne": "Electroplanet",
+      "releve": "22/12/2026",
+      "prix_barre": 5699
+    },
+    {
+      "modele": "Hisense Balai HVC6464A 25 V",
+      "categorie": "balai",
+      "prix": 1999,
+      "enseigne": "Electroplanet",
+      "releve": "22/12/2026",
+      "prix_barre": 2999
+    },
+    {
+      "modele": "Sencor Balai 3 en 1 22,2 V",
+      "categorie": "balai",
+      "prix": 1499,
+      "enseigne": "Electroplanet",
+      "releve": "22/12/2026",
+      "prix_barre": 1699
+    },
+    {
+      "modele": "AEG sans sac AL51C1LD",
+      "categorie": "filaire",
+      "prix": 1099,
+      "enseigne": "Electroplanet",
+      "releve": "22/12/2026",
+      "prix_barre": 1299
+    },
+    {
+      "modele": "Rowenta Balai Flex X-Pert",
+      "categorie": "balai",
+      "prix": 1599,
+      "enseigne": "Electroplanet",
+      "releve": "22/12/2026",
+      "prix_barre": 2589
+    },
+    {
+      "modele": "Hisense sans sac HVCEA02G",
+      "categorie": "filaire",
+      "prix": 799,
+      "enseigne": "Electroplanet",
+      "releve": "22/12/2026",
+      "prix_barre": 1999
+    },
+    {
+      "modele": "Arzum AR4205-1700 22,2 V",
+      "categorie": "balai",
+      "prix": 999,
+      "enseigne": "Electroplanet",
+      "releve": "22/12/2026",
+      "prix_barre": 2299
+    },
+    {
+      "modele": "Taurus Homeland Ultimate",
+      "categorie": "filaire",
+      "prix": 1999,
+      "enseigne": "Electroplanet",
+      "releve": "22/12/2026",
+      "prix_barre": 2499
+    },
+    {
+      "modele": "Beko Balai VRT 51225 VB",
+      "categorie": "balai",
+      "prix": 1499,
+      "enseigne": "Electroplanet",
+      "releve": "22/12/2026",
+      "prix_barre": 1999
+    },
+    {
+      "modele": "Taurus Homeland Cyclone",
+      "categorie": "filaire",
+      "prix": 699,
+      "enseigne": "Electroplanet",
+      "releve": "22/12/2026",
+      "prix_barre": 1299
+    },
+    {
+      "modele": "Rowenta sans fil Wet & Dry X",
+      "categorie": "laveur",
+      "prix": 5999,
+      "enseigne": "Electroplanet",
+      "releve": "22/12/2026",
+      "prix_barre": 6999
+    },
+    {
+      "modele": "Rowenta sans fil X-Clean 4",
+      "categorie": "laveur",
+      "prix": 3999,
+      "enseigne": "Electroplanet",
+      "releve": "22/12/2026",
+      "prix_barre": 4699
+    },
+    {
+      "modele": "Kenwood Balai SVM12.000RD",
+      "categorie": "balai",
+      "prix": 1299,
+      "enseigne": "Electroplanet",
+      "releve": "22/12/2026",
+      "prix_barre": 1599
+    },
+    {
+      "modele": "Rowenta Balai X-Nano Essence",
+      "categorie": "balai",
+      "prix": 1299,
+      "enseigne": "Electroplanet",
+      "releve": "22/12/2026",
+      "prix_barre": 1999
+    },
+    {
+      "modele": "Rowenta Balai X-Force Aqua 12 V",
+      "categorie": "laveur",
+      "prix": 3499,
+      "enseigne": "Electroplanet",
+      "releve": "22/12/2026",
+      "prix_barre": 4699
+    },
+    {
+      "modele": "Taurus Homeland Digital",
+      "categorie": "filaire",
+      "prix": 2499,
+      "enseigne": "Electroplanet",
+      "releve": "22/12/2026",
+      "prix_barre": 2990
+    },
+    {
+      "modele": "Ufesa Balai U5 Digital",
+      "categorie": "balai",
+      "prix": 1129,
+      "enseigne": "Electroplanet",
+      "releve": "22/12/2026",
+      "prix_barre": 2499
+    },
+    {
+      "modele": "Elexia Balai 21,6 V gris",
+      "categorie": "balai",
+      "prix": 799,
+      "enseigne": "Electroplanet",
+      "releve": "22/12/2026",
+      "prix_barre": 1399
+    },
+    {
+      "modele": "Rowenta X-Force 8.6 RH9678WO",
+      "categorie": "balai",
+      "prix": 1999,
+      "enseigne": "Electroplanet",
+      "releve": "22/12/2026",
+      "prix_barre": 3299
+    },
+    {
+      "modele": "Rowenta RH7AD5E0 balai sans fil",
+      "categorie": "balai",
+      "prix": 2499,
+      "enseigne": "Marjane Mall",
+      "releve": "22/12/2026",
+      "prix_barre": 3999
+    },
+    {
+      "modele": "Rowenta Animal 5000 sans fil 45 min",
+      "categorie": "balai",
+      "prix": 1699,
+      "enseigne": "Marjane Mall",
+      "releve": "22/12/2026",
+      "prix_barre": 2099
+    },
+    {
+      "modele": "Aspirateur (réf. générique)",
+      "categorie": "filaire",
+      "prix": 1899,
+      "enseigne": "Bricoma",
+      "releve": "22/12/2026"
+    },
+    {
+      "modele": "iRobot Roomba Plus 775 Combo AutoWash",
+      "categorie": "robot",
+      "prix": 6499,
+      "enseigne": "Electroplanet",
+      "releve": "22/12/2026",
+      "prix_barre": 9999
+    },
+    {
+      "modele": "iRobot Roomba Combo 115 noir",
+      "categorie": "robot",
+      "prix": 4999,
+      "enseigne": "Electroplanet",
+      "releve": "22/12/2026",
+      "prix_barre": 5999
+    }
+  ]
+}

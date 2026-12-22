@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aspirateur.tmbtpstudio.com/sitemap.xml
